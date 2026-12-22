@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63a63639041c05540a43ce35282b20a8, type: 3}
+  m_Name: Red Ink
+  m_EditorClassIdentifier: 
+  surfaces:
+  - {fileID: 2100000, guid: c4e76d75340e1424b92791eb91bd8083, type: 2}
+  - {fileID: 2100000, guid: b5232fe68f2779a4297a3ec88820f5ba, type: 2}
+  - {fileID: 2100000, guid: 5ae7ea7b720afa646b0ff1bfffcaad23, type: 2}
+  - {fileID: 2100000, guid: d915722709e9d6444bee3e62902cfba2, type: 2}
+  - {fileID: 2100000, guid: 748410886c7e82040a61614bd5c67135, type: 2}
+  - {fileID: 2100000, guid: 2b3ea27cf38ede842bc93ebf4cb944a2, type: 2}
+  - {fileID: 2100000, guid: 07784d6f042065a4f95de56af8718a1e, type: 2}
+  - {fileID: 2100000, guid: f35e542694b34fb4da893d39dd8bcb82, type: 2}
+  - {fileID: 2100000, guid: f8c8ef501f7373349907c41fafbb28e3, type: 2}
+  - {fileID: 2100000, guid: 5ab26cdfbecffc340bdb38e356a0f28d, type: 2}
+  - {fileID: 2100000, guid: 9ac25d02e4911044cae10bc863eb3822, type: 2}
+  - {fileID: 2100000, guid: 260600f068909f249ad7dc5740e927c0, type: 2}
+  sky: {fileID: 2100000, guid: e4335d7b2a84c664c88c5c73f5972e7c, type: 2}
+  trail: {fileID: 2100000, guid: e37e13df16b80164989e14932be36836, type: 2}
+  grade: {fileID: 11400000, guid: c23734abe83d1904fb9bb3aebf22b20b, type: 2}
+  sun: {r: 1, g: 0.9764706, b: 0.9254902, a: 1}
+  ambient: {r: 0.80784315, g: 0.7764706, b: 0.74509805, a: 1}
+  haze: {r: 0.9607843, g: 0.92156863, b: 0.83137256, a: 1}
+  accent: {r: 1, g: 0.3254902, b: 0.16862746, a: 1}
+  ink: {r: 0.7019608, g: 0.03529412, b: 0.12941177, a: 1}
+  power: 1.45
+  density: 0.022
+  outline: 1
+  shadows: 1
+  filtering: 1
+  ornament: {fileID: 10208, guid: 0000000000000000e000000000000000, type: 0}
+  fragment: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+  scatter: 0.58

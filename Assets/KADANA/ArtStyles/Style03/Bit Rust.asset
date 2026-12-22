@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63a63639041c05540a43ce35282b20a8, type: 3}
+  m_Name: Bit Rust
+  m_EditorClassIdentifier: 
+  surfaces:
+  - {fileID: 2100000, guid: ab53688152f6d3845b2d42e56577fc3d, type: 2}
+  - {fileID: 2100000, guid: 1e356dd271231f44d889a21275371df6, type: 2}
+  - {fileID: 2100000, guid: 694219484345d404fb444b486da4633f, type: 2}
+  - {fileID: 2100000, guid: 6987959dfccf09a4cace9291930016ca, type: 2}
+  - {fileID: 2100000, guid: 7ff24d1ce6066b246b7a5ce4ba999eb8, type: 2}
+  - {fileID: 2100000, guid: eea9076fd981ec64f9270d0cf3593e53, type: 2}
+  - {fileID: 2100000, guid: 4356aaebbf6497448823f2ee8a8a3156, type: 2}
+  - {fileID: 2100000, guid: e1c280fa292293a448a76042e164a799, type: 2}
+  - {fileID: 2100000, guid: 4e288dfe8af3d744d8537fd31a6c2afc, type: 2}
+  - {fileID: 2100000, guid: 6834fdec739db4c4d9648bc32d4d81fb, type: 2}
+  - {fileID: 2100000, guid: 322701ccb7e286e439ec633485ac9761, type: 2}
+  - {fileID: 2100000, guid: de0ae394f1955f142bed728678bb7018, type: 2}
+  sky: {fileID: 2100000, guid: 0ddfc952259c704449881ec34b48fa68, type: 2}
+  trail: {fileID: 2100000, guid: c1cb4dc9c5d098e4fa380097ccac7093, type: 2}
+  grade: {fileID: 11400000, guid: 9349f9645a1f4914c84b8166b43b0ceb, type: 2}
+  sun: {r: 1, g: 0.74509805, b: 0.5176471, a: 1}
+  ambient: {r: 0.60784316, g: 0.5764706, b: 0.80784315, a: 1}
+  haze: {r: 0.9019608, g: 0.6, b: 0.50980395, a: 1}
+  accent: {r: 0.38431373, g: 1, b: 0.7490196, a: 1}
+  ink: {r: 0.90588236, g: 0.09803922, b: 0.25882354, a: 1}
+  power: 1.45
+  density: 0.024
+  outline: 0
+  shadows: 1
+  filtering: 0
+  ornament: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  fragment: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  scatter: 1

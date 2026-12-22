@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d0060ace9ac30f4491565408eede0cd, type: 3}
+  m_Name: Balance
+  m_EditorClassIdentifier: 
+  health: 100
+  walk: 6
+  sprint: 10
+  jump: 1.5
+  dash: 5
+  recharge: 1.5
+  fov: 95
+  wallTime: 2
+  sensitivity: 0.085
+  gravity: 26
+  grace: 0.12
+  buffer: 0.16
+  protection: 0.45
+  charges: 2
+  seed: 731
+  limit: 16
+  gates:
+  - {x: -9, y: 0, z: 4}
+  - {x: 9, y: 0, z: 6}
+  - {x: -7, y: 0, z: 19}
+  - {x: 7, y: 0, z: 20}
+  - {x: 0, y: 0, z: 34}
+  - {x: 0, y: 0, z: -5}
+  strikes:
+  - normal: 35
+    heavy: 65
+    interval: 0.35
+    reach: 2.8
+    fall: 1.4
+    stop: 0.035
+    bigStop: 0.06
+  - normal: 80
+    heavy: 140
+    interval: 0.85
+    reach: 3
+    fall: 1.75
+    stop: 0.065
+    bigStop: 0.095
+  - normal: 10
+    heavy: 10
+    interval: 0.25
+    reach: 1.5
+    fall: 1
+    stop: 0
+    bigStop: 0
+  enemies:
+  - hp: 70
+    damage: 10
+    speed: 4
+    cooldown: 1.5
+  - hp: 40
+    damage: 8
+    speed: 9
+    cooldown: 1
+  - hp: 300
+    damage: 30
+    speed: 3
+    cooldown: 2.5
+  windows:
+  - 6
+  - 5.5
+  - 5
+  - 4.5
+  - 4
+  - 3.5
+  bonus:
+  - 1
+  - 1.2
+  - 1.5
+  - 2
+  - 2.5
+  - 3
+  swing:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

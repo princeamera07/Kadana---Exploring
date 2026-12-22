@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63a63639041c05540a43ce35282b20a8, type: 3}
+  m_Name: Sunprint
+  m_EditorClassIdentifier: 
+  surfaces:
+  - {fileID: 2100000, guid: 1adb83acd3022314e9509f333eacfddd, type: 2}
+  - {fileID: 2100000, guid: fb403be7e47e7c341aab323dc9b0ad5a, type: 2}
+  - {fileID: 2100000, guid: d7bc3471d6f4c4e49a272419dfa2e2f7, type: 2}
+  - {fileID: 2100000, guid: e26127694cfdbb54d9a6d30111238484, type: 2}
+  - {fileID: 2100000, guid: 644f358c76a18c044bb0cc8df2704673, type: 2}
+  - {fileID: 2100000, guid: bd0c9c1bba9cbe0468cc54ad6e117092, type: 2}
+  - {fileID: 2100000, guid: 5dc777d4f9bfc9d4681b7c8982f10e8a, type: 2}
+  - {fileID: 2100000, guid: e8c4754435730324bb561f48106e54d2, type: 2}
+  - {fileID: 2100000, guid: 05b231688fe06734192183439bb6438d, type: 2}
+  - {fileID: 2100000, guid: 19fa319730260f84c8234535f8d85f75, type: 2}
+  - {fileID: 2100000, guid: ccfa846cb84dfcc45936d2698fa18ad6, type: 2}
+  - {fileID: 2100000, guid: f9b1a25b8af6fdb41963e8fba2d1fe22, type: 2}
+  sky: {fileID: 2100000, guid: 83294b15cde900241ab0c1da8150c844, type: 2}
+  trail: {fileID: 2100000, guid: 48a2dce39239e6a419cc3231c3e686cd, type: 2}
+  grade: {fileID: 11400000, guid: f51fb68bb58300a459322c176e1e83c8, type: 2}
+  sun: {r: 1, g: 0.9490196, b: 0.80784315, a: 1}
+  ambient: {r: 0.74509805, g: 0.6392157, b: 0.92941177, a: 1}
+  haze: {r: 0.45490196, g: 0.8509804, b: 0.96862745, a: 1}
+  accent: {r: 0, g: 0.98039216, b: 0.9372549, a: 1}
+  ink: {r: 0.7764706, g: 0.08235294, b: 0.27058825, a: 1}
+  power: 1.45
+  density: 0.014
+  outline: 0.85
+  shadows: 1
+  filtering: 1
+  ornament: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+  fragment: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  scatter: 1

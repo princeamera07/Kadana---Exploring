@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63a63639041c05540a43ce35282b20a8, type: 3}
+  m_Name: Neutral
+  m_EditorClassIdentifier: 
+  surfaces:
+  - {fileID: 2100000, guid: 08b06b81d9eb59449bf93b2b5be018c5, type: 2}
+  - {fileID: 2100000, guid: ad21ff8c45548c04cb14d0fbd5dd66d7, type: 2}
+  - {fileID: 2100000, guid: 03e1dc752d7b35f45a2611f70900c107, type: 2}
+  - {fileID: 2100000, guid: 32d31cce31fcf9a4ba346aca1add9535, type: 2}
+  - {fileID: 2100000, guid: 72520d61cc30d084792c130ae34fe261, type: 2}
+  - {fileID: 2100000, guid: 6efe738ffdc9a4741a963ba92a2f1de0, type: 2}
+  - {fileID: 2100000, guid: 5997147a05f3e0447b74e95288a619e7, type: 2}
+  - {fileID: 2100000, guid: c17060dc8fa04234ab995c62a224b642, type: 2}
+  - {fileID: 2100000, guid: 239b6c0e87e0b444faed4220b1b197db, type: 2}
+  - {fileID: 2100000, guid: 6561a90f3c099bf4cb116a7acdafdc90, type: 2}
+  - {fileID: 2100000, guid: cae3d80ba036e9a4d9b2cf47bb56da5a, type: 2}
+  - {fileID: 2100000, guid: 7af2f30934fe0874ca6c7fc5a79e7ffc, type: 2}
+  sky: {fileID: 2100000, guid: a8ff52e89d751d0408c2e7662bf53e4b, type: 2}
+  trail: {fileID: 2100000, guid: bf6693846d037a249894f05420f9663e, type: 2}
+  grade: {fileID: 11400000, guid: f95f580c7f617f54fa9c9129dcaa8988, type: 2}
+  sun: {r: 1, g: 0.972549, b: 0.93333334, a: 1}
+  ambient: {r: 0.60784316, g: 0.6392157, b: 0.67058825, a: 1}
+  haze: {r: 0.6784314, g: 0.7764706, b: 0.83137256, a: 1}
+  accent: {r: 0.42352942, g: 0.8509804, b: 0.9137255, a: 1}
+  ink: {r: 0.6117647, g: 0.0627451, b: 0.13333334, a: 1}
+  power: 1.45
+  density: 0.011
+  outline: 0
+  shadows: 2
+  filtering: 1
+  ornament: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  fragment: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+  scatter: 1

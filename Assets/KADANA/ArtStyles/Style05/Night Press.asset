@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63a63639041c05540a43ce35282b20a8, type: 3}
+  m_Name: Night Press
+  m_EditorClassIdentifier: 
+  surfaces:
+  - {fileID: 2100000, guid: 69f530cdabafda2488f69368aa5d7420, type: 2}
+  - {fileID: 2100000, guid: 1bcb37d090dfed6408a61b3c0e8f6508, type: 2}
+  - {fileID: 2100000, guid: ada75567c0e175e4685867e05128cc09, type: 2}
+  - {fileID: 2100000, guid: f386314fb57696b4bb82e943f705ed36, type: 2}
+  - {fileID: 2100000, guid: 697699942cd52bd42a1b1e859b781089, type: 2}
+  - {fileID: 2100000, guid: d56627a71b4a39741870a6536fc5aa7e, type: 2}
+  - {fileID: 2100000, guid: 417c43e546c340a40a6c7b1d6b269f98, type: 2}
+  - {fileID: 2100000, guid: 084f3240e7053814393695c8afd14605, type: 2}
+  - {fileID: 2100000, guid: 92fa080552831864cad88c28a141ebd6, type: 2}
+  - {fileID: 2100000, guid: edf9086bf8d4b9b4ba476364a84632c2, type: 2}
+  - {fileID: 2100000, guid: 84883df1af33dc142a95c43f9ce077ce, type: 2}
+  - {fileID: 2100000, guid: 275e982eda1b1b04b9c363997672fbb5, type: 2}
+  sky: {fileID: 2100000, guid: f332a93acd5ab0941be180b73df258b8, type: 2}
+  trail: {fileID: 2100000, guid: d3052116bcea4f144b71d5575f865a15, type: 2}
+  grade: {fileID: 11400000, guid: 611a741afa7bc1049a5417a143a0c64b, type: 2}
+  sun: {r: 1, g: 0.65882355, b: 0.74509805, a: 1}
+  ambient: {r: 0.4745098, g: 0.46666667, b: 0.7019608, a: 1}
+  haze: {r: 0.34509805, g: 0.45490196, b: 0.6509804, a: 1}
+  accent: {r: 0.96862745, g: 0.8352941, b: 0.27450982, a: 1}
+  ink: {r: 0.92941177, g: 0.09019608, b: 0.3647059, a: 1}
+  power: 1.05
+  density: 0.027
+  outline: 1
+  shadows: 1
+  filtering: 1
+  ornament: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+  fragment: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  scatter: 1.5

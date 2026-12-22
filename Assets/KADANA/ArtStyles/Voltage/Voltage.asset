@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63a63639041c05540a43ce35282b20a8, type: 3}
+  m_Name: Voltage
+  m_EditorClassIdentifier: 
+  surfaces:
+  - {fileID: 2100000, guid: 6146bd13c07a3e24a8ff0fbe05c55902, type: 2}
+  - {fileID: 2100000, guid: 7b379d914ee751b4eaad992334cad3a7, type: 2}
+  - {fileID: 2100000, guid: adaae82d2c39b6942b4f6a8aa48a91b2, type: 2}
+  - {fileID: 2100000, guid: 15052916c561c284a9fb5c39e92ae109, type: 2}
+  - {fileID: 2100000, guid: 594d74131fd2b394e9fd3e2f89dc4143, type: 2}
+  - {fileID: 2100000, guid: f9fa9469b8b8e3a4e9fb9ddcb9d94443, type: 2}
+  - {fileID: 2100000, guid: 32796ea6602861f45907788fcef18948, type: 2}
+  - {fileID: 2100000, guid: 0a2112d62836a634dae2352d2fd7fba4, type: 2}
+  - {fileID: 2100000, guid: 6741d5c3262180242b8eaa050cfab88c, type: 2}
+  - {fileID: 2100000, guid: 0ea3805b81949f5419dee12acbdfb490, type: 2}
+  - {fileID: 2100000, guid: 44a09261ccd83374396fdcf3bdb5d6fc, type: 2}
+  - {fileID: 2100000, guid: 2e4d787ead49d774fbd78cbd627cc48e, type: 2}
+  - {fileID: 2100000, guid: e287e373b81ad314e806e2a21053e405, type: 2}
+  - {fileID: 2100000, guid: 9d6163245afa374429cf2ea43018ce89, type: 2}
+  - {fileID: 2100000, guid: c09f1a0a451c22c4da827fe21056eb72, type: 2}
+  sky: {fileID: 2100000, guid: b64efccb8e28b4447bc0102fc9565642, type: 2}
+  trail: {fileID: 2100000, guid: cde436bc7d50f324ea22ee9304a60bd9, type: 2}
+  print: {fileID: 2100000, guid: 176a54b00a634984d8f99c6888844c58, type: 2}
+  marks:
+  - {fileID: 2100000, guid: cde436bc7d50f324ea22ee9304a60bd9, type: 2}
+  - {fileID: 2100000, guid: ec2a99c647c98f8448ef8e93848d19cf, type: 2}
+  - {fileID: 2100000, guid: 50db91762ed229b4f992a4c728ad83c4, type: 2}
+  - {fileID: 2100000, guid: b20164ab9d28f1a4386b36829513beaa, type: 2}
+  - {fileID: 2100000, guid: 5b9ca7ef6a180824184dfbf489bb033b, type: 2}
+  - {fileID: 2100000, guid: 208feb3314fecbf439baf1f0e4346fcf, type: 2}
+  - {fileID: 2100000, guid: c2f9fc28c2344c84cab2d28ef1306d22, type: 2}
+  - {fileID: 2100000, guid: 7c0b8e20eecd009449673d0ecedacf9c, type: 2}
+  grade: {fileID: 11400000, guid: 65155971f68cf0644a6a45bde5705ec6, type: 2}
+  sun: {r: 1, g: 0.97, b: 0.95, a: 1}
+  ambient: {r: 1, g: 0.9372549, b: 0.80784315, a: 1}
+  haze: {r: 0.52, g: 0.73, b: 1, a: 1}
+  accent: {r: 0.019607844, g: 0.9098039, b: 1, a: 1}
+  ink: {r: 0.9529412, g: 0.09019608, b: 0.23921569, a: 1}
+  power: 1.4
+  density: 0.014
+  outline: 1.02
+  shadows: 1
+  filtering: 0
+  ornament: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  fragment: {fileID: 0}
+  scatter: 1
